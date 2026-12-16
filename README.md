@@ -1,6 +1,14 @@
 # dsh-toolkit
 
-Small, dependency-free CLI tools I use daily — and keep the code short enough to read in one sitting.
+[Command line · 命令行](#command-line) · [Browser · 浏览器](#browser)
+
+## Browser
+
+[Foldshot](https://github.com/Ray-Huan/Foldshot) · Fold out the middle of a long screenshot and keep a visible mark at every cut. [Download the offline HTML file](https://github.com/Ray-Huan/Foldshot/releases/latest/download/foldshot.html).
+
+## Command line
+
+Two Python tools for organizing local files and extracting tables from static pages. Both run with the standard library for the examples below.
 
 | Tool | What it does | Lang | Deps |
 |---|---|---|---|
