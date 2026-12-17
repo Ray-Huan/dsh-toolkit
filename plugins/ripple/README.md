@@ -13,9 +13,9 @@
 
 ## 在 DeepSeek Harness 使用
 
-需要 Git。已在 Windows 的 DSH 0.2.1-rc.5 Web 测试配置验证包安装和配置合成。使用实际的 DSH 工具运行时和测试会话目录验证了调用。各版本的工具接口可能不同。
+需要 Git。已在 Windows 的 DSH 0.2.1-rc.5 隔离 Web 和桌面配置中验证安装、卸载。工具调用使用真实 DSH 运行时和测试会话目录。未测试其他版本或真实模型自动选用工具。
 
-在能找到 `dsh` 的终端执行下列命令。桌面配置名通常为 `desktop`，使用 Web 版时将它改成 `web`。
+桌面版首次使用请先打开 DeepSeek Harness 完成初始化，再完全退出。然后在能找到 `dsh` 的终端执行下列命令。使用 Web 版时将 `desktop` 改成 `web`。
 
 ~~~sh
 dsh plugin --profile desktop add https://github.com/Ray-Huan/dsh-toolkit/releases/download/ripple-v1.0.0/dsh-ripple-1.0.0.tgz
