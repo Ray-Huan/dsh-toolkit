@@ -1,0 +1,24 @@
+{
+  "name": "dsh-ripple",
+  "version": "1.0.0",
+  "description": "Find files often edited together, with evidence from local Git history.",
+  "type": "module",
+  "main": "./plugin.js",
+  "exports": {
+    ".": "./plugin.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "bin": { "ripple": "./cli.js" },
+  "files": ["cli.js", "plugin.js", "ripple.js", "cordis.patch.yml", "LICENSE"],
+  "engines": { "node": ">=22" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": { "test": "node --test test/core.test.js" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ray-Huan/dsh-toolkit.git",
+    "directory": "plugins/ripple"
+  },
+  "keywords": ["deepseek-harness", "dsh-plugin", "git", "code-review"],
+  "license": "MIT"
+}

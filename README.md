@@ -1,6 +1,10 @@
 # dsh-toolkit
 
-[Command line · 命令行](#command-line) · [Browser · 浏览器](#browser)
+[DSH plugins · 插件](#dsh-plugins) · [Command line · 命令行](#command-line) · [Browser · 浏览器](#browser)
+
+## DSH plugins
+
+[Ripple](plugins/ripple) · Check which tests, docs or configuration files often change alongside your current edits. Works in DeepSeek Harness or as a standalone Node.js CLI. [Download the package](https://github.com/Ray-Huan/dsh-toolkit/releases/download/ripple-v1.0.0/dsh-ripple-1.0.0.tgz).
 
 ## Browser
 
